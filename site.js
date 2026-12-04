@@ -24,8 +24,8 @@ function getInquiry() {
     if (!field.reportValidity()) return null;
   }
   return [
-    "한국AI부정방지협회 기관 문의서", "",
-    "기관명: " + organization.value.trim(),
+    "한국AI부정방지협회 기관·기업 문의서", "",
+    "기관·기업명: " + organization.value.trim(),
     "문의 분야: " + category.value, "",
     "문의 내용", details.value.trim()
   ].join("\n");
