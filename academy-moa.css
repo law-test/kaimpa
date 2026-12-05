@@ -114,3 +114,144 @@
   #kaimpa-academy-home .kai-section { padding-block: 16px; }
   #kaimpa-academy-home .kai-plan, #kaimpa-academy-home .kai-lessons li { break-inside: avoid; }
 }
+
+/* Association academy: the installed WordPress homepage and learning room. */
+@media screen {
+  #kaimpa-academy-home:not(.kai-institute) {
+    --kai-navy: #142c40;
+    --kai-ink: #223844;
+    --kai-muted: #475b62;
+    --kai-teal: #00645e;
+    --kai-mint: #b3e5cf;
+    --kai-line: #c5d1cc;
+    --kai-paper: #efF3ed;
+    --kai-serif: "Noto Serif KR", Batang, "바탕", AppleMyungjo, Georgia, serif;
+    background: #fbfaf5;
+    font-size: 17px;
+  }
+  #kaimpa-academy-home:not(.kai-institute) .kai-in { width: min(1200px, calc(100% - 96px)); }
+  #kaimpa-academy-home:not(.kai-institute) > header.kai-top { position: relative; min-height: 88px; padding-block: 14px; border-bottom: 1px solid #bdc9c4; }
+  #kaimpa-academy-home:not(.kai-institute) > header.kai-top::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: linear-gradient(90deg, #163546 0 66%, #177066 66% 90%, #bf944b 90%); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-brand { gap: 15px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-brand img { width: clamp(165px,17vw,223px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-brand span { border-left-color:#a4b4ae; color: #285950; padding-left: 15px; font: 700 20px/1.25 var(--kai-serif); letter-spacing: -.055em; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav { gap: 8px clamp(17px,2.8vw,37px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav a { color: #253c45; font-size: 15px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav a[href*="online-classroom"] { color: #fff; background: #154f4d; padding: 0 17px; border-radius: 2px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero { position: relative; isolation: isolate; overflow: hidden; border-bottom: 5px solid #ba9b62; background: radial-gradient(ellipse at 92% 0%, #236361 0%, transparent 48%), linear-gradient(112deg, #0e2235 0%, #163747 68%, #123d46 100%); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero-inner { grid-template-columns: 1.02fr 1fr; min-height: clamp(445px,38vw,560px); gap: clamp(26px,5vw,76px); padding-block: clamp(50px,5vw,72px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-status { color: #d7e6d9; font-size: 14px; letter-spacing: .03em; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-status::before { width: 23px; height: 2px; border: 0; border-radius: 0; background: #dfbc78; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero h1 { font: 700 clamp(57px,6.15vw,91px)/1.09 var(--kai-serif); letter-spacing: -.078em; color: #fffdf4; margin: 18px 0 21px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-intro { max-width: 28em; color: #e7eee9; line-height: 1.75; font-size: clamp(16px,1.4vw,19px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-actions { gap: 8px; margin-top: 27px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-btn { min-height: 46px; border-radius: 2px; border-color:#9ab5ae; padding: 8px 15px; font-size: 15px; color: #fffdf7; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-btn.kai-primary { background: #f0e1b8; color: #18372f; border-color:#f0e1b8; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-btn.kai-primary:hover { background: #fff1c8; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figure { position: relative; isolation: isolate; margin: 0; padding: clamp(30px,4vw,55px) 14px 0; min-width: 0; border: 1px solid #5e8684; box-shadow: 9px 9px 0 #0e2d37; background-color: #183b49; background-image: linear-gradient(#d5fff20c 1px,transparent 1px),linear-gradient(90deg,#d5fff20c 1px,transparent 1px); background-size: 24px 24px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figure::before { content: ""; position: absolute; inset: 9px; z-index: -1; border: 1px solid #a7c2b838; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figure img { width: 100%; margin: 0; filter: drop-shadow(0 8px 9px #081d2b66); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figcaption { margin: 16px -14px 0; border-top: 1px solid #5e8684; padding: 9px 16px; color: #e0eae3; background: #122f3d; font-size: 13px; letter-spacing: .01em; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-section { background:#fbfaf5; padding-block:clamp(44px,5.7vw,78px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-section.kai-light { background:#ebf0ea; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-grid { grid-template-columns: minmax(190px,.63fr) minmax(0,1.37fr); gap:clamp(28px,6.5vw,94px); }
+  #kaimpa-academy-home:not(.kai-institute) h2 { font: 700 clamp(30px,3.25vw,45px)/1.25 var(--kai-serif); letter-spacing:-.068em; }
+  #kaimpa-academy-home:not(.kai-institute) h2::before { width:40px; height:3px; margin-bottom:13px; background: #a0773a; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-grid > div > p { line-height: 1.75; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan { border: 1px solid #c2cdc3; border-radius: 2px; background:#fffefa; margin-top: 23px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan > div { border-top: 3px solid #286e63; padding: 17px clamp(15px,2vw,29px) 20px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan > div + div { border-left-color:#c2cdc3; border-top-color:#937343; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan p strong { font-family: Georgia, "Times New Roman", serif; font-size:clamp(39px,4.3vw,62px); font-weight:500; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan h3 { font-size: 16px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-link { display:inline-flex; align-items:center; min-height:44px; line-height:1.5; color: #07594f; text-decoration: underline; text-underline-offset:.28em; font-weight:700; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons { counter-reset:none; background:#fffefa; border:1px solid #c1cec3; border-top:3px solid #25564f; border-radius:2px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li { padding:19px clamp(14px,2.4vw,28px); gap:12px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li:last-child { border-bottom:0; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons h3 { line-height:1.5; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons .kai-no { color:#285c52; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li > :last-child { white-space:nowrap; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons video { max-width:100%; height:auto; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-practice { background:#fffefa; border:1px solid #c1cec3; border-left:4px solid #2a6a5e; border-radius:2px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-practice .kai-q { margin:8px 0; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-practice summary { line-height:1.63; min-height:46px; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field .kai-grid > div { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field .kai-grid > div > p { grid-column:1 / -1; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field details.kai-practice { margin:0; padding:12px 14px; border:1px solid #b4c5ba; border-top:3px solid #4a7465; align-self:start; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field details.kai-practice > summary { padding:7px 0; display:list-item; color:#264e42; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field details.kai-practice ul { margin:.55em 0; padding-left:1.2em; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-grid > div > p + h3 { margin-top:22px; border-top:1px solid #bdcac0; padding-top:16px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-contact { border-top:1px solid #c7cfc3; background:#f6f2e8; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-contact a[href^="tel:"] { padding:5px 0; color:#07564e; text-decoration:underline; text-underline-offset:.25em; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-bottom { background:#142d3b; color:#dbe4dc; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-bottom > .kai-in { padding-block:26px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-bottom :is(a,strong) { color:#f2efdd; }
+  #kaimpa-academy-home:not(.kai-institute) :is(a,summary):focus-visible, body.page-id-2015 .koc-course :is(a,button,summary,input):focus-visible { outline:3px solid #a74413; outline-offset:4px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero a:focus-visible, #kaimpa-academy-home:not(.kai-institute) .kai-bottom a:focus-visible { outline-color:#ffe7a6; }
+
+  /* The LMS renders this section immediately after its WordPress page header. */
+  body.page-id-2015 .koc-course { box-sizing:border-box; width:min(1136px,calc(100% - 80px)); max-width:none; margin:clamp(24px,4vw,52px) auto 56px; border:1px solid #c6cfc3; border-top:4px solid #a58148; background:#fbfaf5; color:#1f363c; padding:clamp(26px,4.6vw,68px); font:400 17px/1.7 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; overflow-wrap:anywhere; word-break:keep-all; }
+  body.page-id-2015 .koc-course *, body.page-id-2015 .koc-course *::before, body.page-id-2015 .koc-course *::after { box-sizing:border-box; }
+  body.page-id-2015 .koc-course > h2 { max-width:24ch; margin:0 0 18px; font:700 clamp(32px,4.2vw,58px)/1.22 "Noto Serif KR",Batang,"바탕",AppleMyungjo,Georgia,serif; letter-spacing:-.065em; color:#193b44; }
+  body.page-id-2015 .koc-course > p { max-width:46em; font-size:clamp(16px,1.3vw,19px); }
+  body.page-id-2015 .koc-course a.koc-action { min-height:48px; display:inline-flex; align-items:center; justify-content:center; padding:9px 22px; border-radius:2px; text-decoration:none; font-weight:750; }
+  body.page-id-2015 .koc-course:not([data-url]) { position:relative; isolation:isolate; min-height:340px; padding-right:clamp(285px,34%,425px); color:#e7eee9; border:0; border-top:4px solid #c3a677; background:linear-gradient(105deg,#10263a 0%,#173d48 70%,#24514e 100%); box-shadow:9px 9px 0 #e0e3d9; }
+  body.page-id-2015 .koc-course:not([data-url])::after { content:""; position:absolute; pointer-events:none; z-index:-1; top:15%; right:3.5%; width:30%; height:70%; border-block:1px solid #64827d; background:url("https://kaimpa.or.kr/smart-glasses.png") center / contain no-repeat; }
+  body.page-id-2015 .koc-course:not([data-url]) > h2 { color:#fffdf4; }
+  body.page-id-2015 .koc-course:not([data-url]) > p { color:#e2eae5; max-width:37em; margin:0 0 23px; }
+  body.page-id-2015 .koc-course:not([data-url]) a.koc-action { color:#19362f; background:#f0e1b8; border:1px solid #f0e1b8; }
+  body.page-id-2015 .koc-course:not([data-url]) a.koc-action ~ a.koc-action { color:#fff; background:transparent; border-color:#abc4bb; }
+  body.page-id-2015 .koc-course:not([data-url]) a.koc-action:hover { text-decoration:underline; text-underline-offset:.24em; }
+  body.page-id-2015 .koc-course:not([data-url]) a:focus-visible { outline-color:#ffe7a6; }
+  body.page-id-2015 .koc-course[data-url] .koc-layout { grid-template-columns:minmax(190px,.85fr) minmax(0,1.9fr); gap:26px; margin-top:32px; }
+  body.page-id-2015 .koc-course[data-url] [data-lessons] { gap:8px; }
+  body.page-id-2015 .koc-course[data-url] [data-lesson] { width:100%; white-space:normal; overflow-wrap:anywhere; font-family:inherit;font-weight:650;font-size:16px;line-height:1.5; text-align:left; background:#fffefc; border:1px solid #c1cfc5; border-left:4px solid #abc1b7; border-radius:2px; padding:12px; min-height:52px; }
+  body.page-id-2015 .koc-course[data-url] [data-lesson][aria-current="step"] { border:1px solid #43816d; border-left:4px solid #236751; background:#e4eee1; }
+  body.page-id-2015 .koc-course[data-url] video { width:100%; max-width:100%; aspect-ratio:16/9; background:#152d3b; }
+  body.page-id-2015 .koc-course[data-url] [data-status] { font-size:15px; }
+  body.page-id-2015 .koc-course[data-url] :is([data-assess],[data-certificate]):not(:empty) { border-top:2px solid #8b9e8c; padding-top:21px; }
+  body.page-id-2015 .koc-course[data-url] :is([data-assess],[data-certificate]) button { min-height:46px; border-radius:2px; font-weight:700; }
+  body.page-id-2015 .koc-course[data-url] fieldset { background:#fffefa; min-width:0; border:1px solid #c2cec1; border-radius:2px; }
+  body.page-id-2015 .koc-course[data-url] label { min-height:44px; }
+}
+@media screen and (max-width: 860px) {
+  #kaimpa-academy-home:not(.kai-institute) .kai-in { width:calc(100% - 52px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero-inner { gap:25px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-grid { gap:28px; grid-template-columns:minmax(160px,.54fr) minmax(0,1.46fr); }
+  body.page-id-2015 .koc-course { width:calc(100% - 52px); }
+}
+@media screen and (max-width: 740px) {
+  #kaimpa-academy-home:not(.kai-institute) .kai-in { width:calc(100% - 36px); }
+  #kaimpa-academy-home:not(.kai-institute) > header.kai-top { min-height:0; padding-block:12px 6px; gap:3px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav { width:100%; justify-content:space-between; gap:2px 8px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav a { min-height:44px; font-size:14px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav a[href*="online-classroom"] { min-height:44px; padding-inline:9px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero-inner { grid-template-columns:1fr; min-height:0; gap:27px; padding-block:38px 32px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero h1 { font-size:clamp(43px,11vw,65px); margin:13px 0 17px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-intro { font-size: 16px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-actions { margin-top:18px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-btn { padding-inline:11px; font-size:14px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figure { width:min(100%,455px); padding:15px 13px 0; box-shadow:5px 5px 0 #0e2d37; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figure img { max-width:275px; margin-inline:auto; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero figcaption { margin:8px -13px 0; padding-block:6px; font-size:12px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-grid { grid-template-columns:1fr; gap:19px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li { grid-template-columns:1fr auto; gap:3px 10px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li > div { grid-column:1 / -1; grid-row:2; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-lessons > li > :last-child { grid-column:2; grid-row:1; }
+  #kaimpa-academy-home:not(.kai-institute) #kai-field .kai-grid > div { grid-template-columns:1fr; }
+  body.page-id-2015 .koc-course { width:calc(100% - 36px); padding:24px; margin:22px auto 40px; }
+  body.page-id-2015 .koc-course:not([data-url]) { padding:26px 23px 21px; min-height:0; box-shadow:5px 5px 0 #e0e3d9; }
+  body.page-id-2015 .koc-course:not([data-url])::after { position:static; display:block; width:100%; max-width:320px; height:95px; margin:18px auto 0; }
+  body.page-id-2015 .koc-course[data-url] .koc-layout { grid-template-columns:1fr; gap:18px; margin-top:24px; }
+}
+@media screen and (max-width: 375px) {
+  #kaimpa-academy-home:not(.kai-institute) .kai-in, body.page-id-2015 .koc-course { width:calc(100% - 28px); }
+  #kaimpa-academy-home:not(.kai-institute) .kai-actions { gap:6px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-hero h1 { font-size:42px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav { gap:2px 6px; }
+  #kaimpa-academy-home:not(.kai-institute) .kai-plan > div { padding-inline:11px; }
+  body.page-id-2015 .koc-course:not([data-url]) { padding:22px 15px 17px; }
+  body.page-id-2015 .koc-course a.koc-action { padding-inline:13px; }
+}
+@media (forced-colors:active) {
+  #kaimpa-academy-home:not(.kai-institute) .kai-top nav a, #kaimpa-academy-home:not(.kai-institute) .kai-btn, body.page-id-2015 .koc-course a.koc-action, body.page-id-2015 .koc-course button {border:1px solid ButtonText;}
+}
