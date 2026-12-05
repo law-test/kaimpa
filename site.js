@@ -29,6 +29,23 @@
   };
   if (/(\/|index\.html)$/.test(location.pathname) && moved[location.hash]) location.replace(moved[location.hash]);
 
+  // 뉴스 영상: 누르면 그 자리에서 재생한다. 스크립트가 꺼져 있으면 방송사 영상 주소로 이동한다.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.yt[data-yt]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.className = 'yt-frame';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.getAttribute('data-yt')) + '?autoplay=1&rel=0&playsinline=1';
+    f.title = (a.getAttribute('aria-label') || '뉴스 영상').replace(/^영상 재생: /, '');
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    var fig = a.closest('.clip');
+    if (fig) fig.classList.add('playing');
+    a.parentNode.replaceChild(f, a);
+    f.focus();
+  });
   var print = document.querySelector('.js-print');
   if (print) {
     print.hidden = false;
