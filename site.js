@@ -1,29 +1,35 @@
-"use strict";
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('gnb');
+  if (btn && nav) {
+    var header = document.querySelector('.site-header');
+    var set = function (open) {
+      // 펼친 메뉴가 화면 아래로 넘치지 않게, 머리글 아래 남은 높이만큼만 쓰고 그 안에서 스크롤한다.
+      if (open) nav.style.maxHeight = Math.max(160, window.innerHeight - header.getBoundingClientRect().bottom) + 'px';
+      nav.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    window.addEventListener('resize', function () { if (nav.classList.contains('open')) set(true); else nav.style.maxHeight = ''; });
+    btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !btn.contains(e.target)) set(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); }
+    });
+  }
 
-const mobileNav = document.querySelector(".mobile-nav");
-if (mobileNav) {
-  mobileNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => { mobileNav.open = false; });
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && mobileNav.open) {
-      mobileNav.open = false;
-      mobileNav.querySelector("summary").focus();
-    }
-  });
-  document.addEventListener("click", (event) => {
-    if (mobileNav.open && !mobileNav.contains(event.target)) mobileNav.open = false;
-  });
-}
+  // 한 쪽짜리였던 예전 주소(#program 등)로 들어오면 새 화면으로 옮긴다.
+  var moved = {
+    '#about': 'about.html', '#greeting': 'about.html#greeting', '#people': 'about.html#people',
+    '#contact': 'about.html#location', '#program': 'program.html', '#research': 'types.html', '#news': 'news.html'
+  };
+  if (/(\/|index\.html)$/.test(location.pathname) && moved[location.hash]) location.replace(moved[location.hash]);
 
-const printButton = document.querySelector(".js-print");
-if (printButton) {
-  printButton.hidden = false;
-  printButton.addEventListener("click", () => {
-    document.body.classList.add("print-program");
-    window.print();
-  });
-  window.addEventListener("afterprint", () => {
-    document.body.classList.remove("print-program");
-  });
-}
+  var print = document.querySelector('.js-print');
+  if (print) {
+    print.hidden = false;
+    print.addEventListener('click', function () { window.print(); });
+  }
+})();
