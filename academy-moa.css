@@ -396,3 +396,10 @@
     font-family: "Noto Serif KR", Batang, "바탕", AppleMyungjo, Georgia, serif !important;
   }
 }
+
+@media screen {
+  #kaimpa-academy-home.kai-institute :is(h1,h2,h3),
+  #kaimpa-academy-home.kai-institute :is(h1,h2,h3) span {
+    font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif !important;
+  }
+}
