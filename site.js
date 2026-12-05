@@ -9,7 +9,9 @@
       nav.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
-    window.addEventListener('resize', function () { if (nav.classList.contains('open')) set(true); else nav.style.maxHeight = ''; });
+    var refit = function () { if (nav.classList.contains('open')) set(true); else nav.style.maxHeight = ''; };
+    window.addEventListener('resize', refit);
+    window.addEventListener('scroll', refit, { passive: true });
     btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
     document.addEventListener('click', function (e) {
