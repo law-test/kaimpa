@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="1교시 맛보기 강의: 관찰과 추측을 구분하는 법">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset=".35" stop-color="#0b1e3f"/><stop offset="1" stop-color="#17386c"/></linearGradient></defs>
+<rect width="1280" height="720" fill="url(#g)"/>
+<g font-family="'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<text x="96" y="156" fill="#9ee6dc" font-size="46" font-weight="600">1교시 맛보기 강의</text>
+<text x="96" y="278" fill="#fff" font-size="86" font-weight="700" letter-spacing="-2">관찰과 추측을</text>
+<text x="96" y="388" fill="#fff" font-size="86" font-weight="700" letter-spacing="-2">구분하는 법</text>
+</g>
+<circle cx="1090" cy="262" r="88" fill="#0b1e3f" fill-opacity=".84" stroke="#fff" stroke-opacity=".9" stroke-width="7"/>
+<path d="M1065 216v92l77-46z" fill="#fff"/>
+</svg>
