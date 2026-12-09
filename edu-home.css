@@ -1,0 +1,237 @@
+/* 한국AI부정방지협회 연수원 첫 화면.
+   협회 홈페이지(kaimpa.or.kr의 styles.css)와 같은 색·글꼴·구성요소를 쓴다.
+   연수원은 워드프레스 테마 안에서 뜨므로, 테마 스타일이 섞이지 않게 모든 규칙을 #kaimpa-edu 아래에 둔다. */
+#kaimpa-edu {
+  --navy: #0b1e3f; --navy-2: #163463; --teal: #0b7468; --teal-2: #14a394; --ink: #1c2638; --slate: #4b5a6e;
+  --paper: #f4f6f9; --sky: #e8f0f8; --rule: #d7dee8; --focus: #1d4ed8;
+  font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  font-size: 17px; font-weight: 400; line-height: 1.75; color: var(--ink); background: #fff;
+  word-break: keep-all; overflow-wrap: break-word; text-align: left; -webkit-text-size-adjust: 100%;
+}
+#kaimpa-edu, #kaimpa-edu *, #kaimpa-edu *::before, #kaimpa-edu *::after { box-sizing: border-box; }
+/* 연수원 테마는 p·div 글꼴을 !important로 고정해 두었다. 이 화면 안에서는 협회 홈페이지 글꼴을 쓴다. */
+#kaimpa-edu, #kaimpa-edu * { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif !important; }
+/* 테마가 요소에 준 여백·테두리·글꼴을 지운다. */
+#kaimpa-edu :where(h1, h2, h3, p, ul, ol, li, dl, dt, dd, figure, figcaption, table, thead, tbody, tfoot, tr, th, td, address, details, summary, nav, header, footer, section) {
+  margin: 0; padding: 0; border: 0; font: inherit; color: inherit; background: none; letter-spacing: normal; text-transform: none; text-align: inherit;
+}
+#kaimpa-edu :where(ul, ol) { list-style: none; }
+#kaimpa-edu :where(img, video) { display: block; max-width: 100%; height: auto; border: 0; border-radius: 0; box-shadow: none; }
+#kaimpa-edu a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; background: none; box-shadow: none; }
+#kaimpa-edu a:hover { color: var(--navy); }
+#kaimpa-edu :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+#kaimpa-edu :where(h1, h2, h3) { text-wrap: balance; letter-spacing: -.02em; }
+#kaimpa-edu [id] { scroll-margin-top: 104px; }
+#kaimpa-edu .ke-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+#kaimpa-edu .ke-skip { position: absolute; left: 16px; top: -60px; z-index: 100; padding: 10px 16px; background: var(--navy); color: #fff; font-weight: 600; text-decoration: none; }
+#kaimpa-edu .ke-skip:focus { top: 12px; }
+
+/* 상단 띠와 머리글 */
+#kaimpa-edu .ke-topbar { background: var(--navy); color: #d3dce8; font-size: 14px; }
+#kaimpa-edu .ke-topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 40px; }
+#kaimpa-edu .ke-topbar-links { display: flex; gap: 22px; }
+#kaimpa-edu .ke-topbar a { padding: 6px 0; color: #fff; font-weight: 600; text-decoration: none; white-space: nowrap; }
+#kaimpa-edu .ke-topbar a:hover { text-decoration: underline; }
+#kaimpa-edu .ke-topbar :focus-visible, #kaimpa-edu .ke-hero :focus-visible { outline-color: #9ee6dc; }
+#kaimpa-edu .ke-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--rule); }
+body.admin-bar #kaimpa-edu .ke-header { top: 32px; }
+#kaimpa-edu .ke-header-in { display: flex; align-items: center; gap: 24px; min-height: 84px; }
+#kaimpa-edu .ke-brand { display: flex; align-items: center; flex: none; color: var(--navy); text-decoration: none; }
+#kaimpa-edu .ke-brand img { width: auto; height: 44px; }
+#kaimpa-edu .ke-brand span { margin-left: 14px; padding-left: 14px; border-left: 1px solid var(--rule); font-size: 20px; font-weight: 700; line-height: 1.2; }
+#kaimpa-edu .ke-gnb { display: flex; margin-left: auto; }
+#kaimpa-edu .ke-gnb a { display: block; padding: 28px 16px; color: var(--navy); font-size: 17px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+#kaimpa-edu .ke-gnb a:hover { color: var(--teal); box-shadow: inset 0 -3px 0 var(--teal-2); }
+#kaimpa-edu .ke-room { display: inline-flex; align-items: center; flex: none; min-height: 44px; padding: 0 20px; background: var(--navy); border-radius: 4px; color: #fff; font-size: 16.5px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+#kaimpa-edu .ke-room:hover { background: var(--teal); color: #fff; }
+
+/* 단추 */
+#kaimpa-edu .ke-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; border: 1px solid transparent; border-radius: 4px; font-size: 16px; font-weight: 600; line-height: 1.3; text-decoration: none; }
+#kaimpa-edu .ke-btn-light { background: #fff; color: var(--navy); }
+#kaimpa-edu .ke-btn-light:hover { background: var(--sky); color: var(--navy); }
+#kaimpa-edu .ke-btn-ghost { border-color: rgba(255, 255, 255, .6); color: #fff; }
+#kaimpa-edu .ke-btn-ghost:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+#kaimpa-edu .ke-btn-solid { background: var(--navy); color: #fff; }
+#kaimpa-edu .ke-btn-solid:hover { background: var(--navy-2); color: #fff; }
+#kaimpa-edu .ke-btn-outline { background: #fff; border-color: var(--navy); color: var(--navy); }
+#kaimpa-edu .ke-btn-outline:hover { background: var(--paper); }
+#kaimpa-edu .ke-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* 첫 구역 */
+#kaimpa-edu .ke-hero { padding: 28px 0 0; background: var(--paper); }
+#kaimpa-edu .ke-hero-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 52px 56px; border-radius: 14px; background: var(--navy) linear-gradient(120deg, #0b1e3f 40%, #17386c); color: #fff; }
+#kaimpa-edu .ke-status { margin-bottom: 12px; color: #9ee6dc; font-size: 15.5px; font-weight: 700; }
+#kaimpa-edu .ke-hero h1 { margin-bottom: 18px; font-size: clamp(30px, 3.4vw, 44px); font-weight: 700; line-height: 1.3; color: #fff; }
+#kaimpa-edu .ke-hero-text > p:not(.ke-status) { max-width: 30em; margin-bottom: 30px; color: #d6dfeb; font-size: 17.5px; }
+#kaimpa-edu .ke-hero-fig { padding: 26px 22px 16px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 10px; background: rgba(255, 255, 255, .04); }
+#kaimpa-edu .ke-hero-fig img { width: 100%; }
+#kaimpa-edu .ke-hero-fig figcaption { margin-top: 10px; color: #c5d2e3; font-size: 14.5px; text-align: right; }
+
+/* 과정 요약 띠 */
+#kaimpa-edu .ke-strip { padding: 24px 0 40px; background: var(--paper); }
+#kaimpa-edu .ke-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+#kaimpa-edu .ke-facts > div { padding: 16px 22px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+#kaimpa-edu .ke-facts dt { color: var(--slate); font-size: 14.5px; }
+#kaimpa-edu .ke-facts dd { color: var(--navy); font-size: 21px; font-weight: 700; line-height: 1.45; }
+
+/* 본문 구역 */
+#kaimpa-edu .ke-sec { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+#kaimpa-edu .ke-alt { background: var(--paper); }
+#kaimpa-edu .ke-sec h2 { margin-bottom: 26px; padding-bottom: 14px; border-bottom: 2px solid var(--navy); color: var(--navy); font-size: 30px; font-weight: 700; line-height: 1.35; }
+#kaimpa-edu .ke-sec h3 { margin: 44px 0 14px; color: var(--navy); font-size: 21px; font-weight: 700; line-height: 1.45; }
+#kaimpa-edu .ke-lead { max-width: 46em; margin-bottom: 24px; font-size: 18.5px; line-height: 1.85; }
+#kaimpa-edu .ke-defs { border-top: 1px solid var(--rule); }
+#kaimpa-edu .ke-sec h2 + .ke-defs { margin-top: -10px; border-top: 0; }
+#kaimpa-edu .ke-defs > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; padding: 18px 4px; border-bottom: 1px solid var(--rule); }
+#kaimpa-edu .ke-defs dt { color: var(--navy); font-weight: 700; }
+
+/* 교과표 */
+#kaimpa-edu table { width: 100%; border-collapse: collapse; border-top: 2px solid var(--navy); font-size: 16px; }
+#kaimpa-edu th, #kaimpa-edu td { padding: 14px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; line-height: 1.65; }
+#kaimpa-edu thead th { background: #e9eef4; color: var(--navy); font-weight: 700; white-space: nowrap; }
+#kaimpa-edu tbody th { width: 64px; color: var(--teal); font-weight: 700; }
+#kaimpa-edu td strong { display: block; color: var(--navy); font-weight: 700; }
+#kaimpa-edu td span { display: block; color: var(--slate); font-size: 15px; }
+#kaimpa-edu .ke-by { white-space: nowrap; }
+#kaimpa-edu .ke-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#kaimpa-edu tfoot th, #kaimpa-edu tfoot td { background: #e9eef4; color: var(--navy); font-weight: 700; }
+
+/* 교수진 */
+#kaimpa-edu .ke-roster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--rule); }
+#kaimpa-edu .ke-roster > li { padding: 22px 4px; border-bottom: 1px solid var(--rule); }
+#kaimpa-edu .ke-role { color: var(--teal); font-size: 15px; font-weight: 700; }
+#kaimpa-edu .ke-name { margin: 2px 0 8px; color: var(--navy); font-size: 22px; font-weight: 700; }
+#kaimpa-edu .ke-career { padding-left: 20px; list-style: disc; color: var(--slate); font-size: 15.5px; line-height: 1.7; }
+#kaimpa-edu .ke-more { margin-top: 26px; }
+
+/* 수강 절차 */
+#kaimpa-edu .ke-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; counter-reset: ke-step; }
+#kaimpa-edu .ke-steps > li { counter-increment: ke-step; padding: 24px 24px 26px; border: 1px solid var(--rule); border-top: 4px solid var(--navy); border-radius: 0 0 10px 10px; background: #fff; }
+#kaimpa-edu .ke-steps > li::before { content: counter(ke-step); display: block; margin-bottom: 6px; color: var(--teal); font-size: 22px; font-weight: 800; line-height: 1.2; }
+#kaimpa-edu .ke-steps strong { display: block; margin-bottom: 8px; color: var(--navy); font-size: 19px; font-weight: 700; line-height: 1.4; }
+#kaimpa-edu .ke-steps p { color: var(--slate); font-size: 16px; line-height: 1.7; }
+
+/* 맛보기 강의와 사례 문제 */
+#kaimpa-edu .ke-previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; }
+#kaimpa-edu .ke-previews video { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #0b1e3f; }
+#kaimpa-edu .ke-previews figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-top: 12px; color: var(--slate); font-size: 14.5px; }
+#kaimpa-edu .ke-previews figcaption strong { flex: 0 0 100%; color: var(--ink); font-size: 16.5px; font-weight: 700; line-height: 1.5; }
+#kaimpa-edu .ke-practice { max-width: 860px; padding: 26px 30px; border: 1px solid var(--rule); border-left: 5px solid var(--teal-2); border-radius: 10px; background: #fff; }
+#kaimpa-edu .ke-q { margin-bottom: 6px; color: var(--navy); font-size: 19px; font-weight: 700; line-height: 1.6; }
+#kaimpa-edu .ke-hint { margin-bottom: 12px; color: var(--slate); font-size: 15px; }
+#kaimpa-edu .ke-practice details { border-top: 1px solid var(--rule); }
+#kaimpa-edu .ke-practice summary { padding: 13px 4px; color: var(--ink); font-weight: 600; cursor: pointer; }
+#kaimpa-edu .ke-practice summary:hover { color: var(--teal); }
+#kaimpa-edu .ke-practice details p { padding: 0 4px 14px 24px; color: var(--slate); font-size: 16px; }
+#kaimpa-edu .ke-sec h2 + h3 { margin-top: 0; }
+/* 참고 보도 영상 */
+#kaimpa-edu .ke-report { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 30px; align-items: center; padding: 16px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+#kaimpa-edu .ke-report iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: #000; }
+#kaimpa-edu .ke-report figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding-right: 14px; color: var(--slate); font-size: 14.5px; }
+#kaimpa-edu .ke-report figcaption strong { flex: 0 0 100%; margin-bottom: 4px; color: var(--navy); font-size: 23px; font-weight: 700; line-height: 1.4; }
+#kaimpa-edu .ke-report figcaption p { flex: 0 0 100%; max-width: 33em; margin: 12px 0 0; color: var(--ink); font-size: 16.5px; line-height: 1.75; }
+
+/* 교육 원칙 */
+#kaimpa-edu .ke-principles { border-top: 1px solid var(--rule); }
+#kaimpa-edu .ke-principles li { padding: 16px 4px; border-bottom: 1px solid var(--rule); }
+#kaimpa-edu .ke-principles strong { color: var(--navy); font-weight: 700; }
+
+/* 수강 문의 */
+#kaimpa-edu .ke-contact { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+#kaimpa-edu .ke-card { border-top: 2px solid var(--navy); }
+#kaimpa-edu .ke-card > div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; padding: 16px 4px; border-bottom: 1px solid var(--rule); }
+#kaimpa-edu .ke-card dt { color: var(--slate); }
+#kaimpa-edu .ke-card dd { color: var(--navy); font-weight: 600; }
+#kaimpa-edu .ke-card dd a { color: var(--navy); }
+#kaimpa-edu .ke-note { padding: 24px 26px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; }
+#kaimpa-edu .ke-note strong { display: block; margin-bottom: 8px; color: var(--navy); font-size: 18px; font-weight: 700; }
+#kaimpa-edu .ke-note p { color: var(--slate); }
+#kaimpa-edu .ke-note .ke-actions { margin-top: 18px; }
+
+/* 바닥글 */
+#kaimpa-edu .ke-footer { padding: 38px 0 44px; border-top: 3px solid var(--navy); background: var(--paper); font-size: 14.5px; }
+#kaimpa-edu .ke-footer-in { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 44px; align-items: start; }
+#kaimpa-edu .ke-footer-logo { width: 210px; }
+#kaimpa-edu .ke-footer-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-bottom: 14px; }
+#kaimpa-edu .ke-footer-links a { display: inline-block; padding: 4px 0; color: var(--navy); font-weight: 700; text-decoration: none; }
+#kaimpa-edu .ke-footer-links a:hover { text-decoration: underline; }
+#kaimpa-edu .ke-footer address { font-style: normal; line-height: 1.8; }
+#kaimpa-edu .ke-footer address span { display: inline-block; margin-right: 18px; }
+#kaimpa-edu .ke-footer address a { color: var(--ink); text-decoration: none; }
+#kaimpa-edu .ke-footer address a:hover { text-decoration: underline; }
+#kaimpa-edu .ke-copy { margin-top: 6px; color: var(--slate); font-size: 13.5px; }
+
+/* 화면 폭별 조정 */
+@media (max-width: 1100px) {
+  #kaimpa-edu .ke-report { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; }
+  #kaimpa-edu .ke-hero-main { grid-template-columns: 1fr; gap: 32px; padding: 44px 44px 40px; }
+  #kaimpa-edu .ke-facts, #kaimpa-edu .ke-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* 넓은 화면용 머리글이 막 시작되는 폭에서는, 웹 글꼴이 붙기 전의 대체 글꼴로도 한 줄에 들어가도록 간격을 줄인다. */
+@media (min-width: 1021px) and (max-width: 1120px) {
+  #kaimpa-edu .ke-header-in { gap: 14px; }
+  #kaimpa-edu .ke-brand img { height: 38px; }
+  #kaimpa-edu .ke-brand span { margin-left: 12px; padding-left: 12px; font-size: 18px; }
+  #kaimpa-edu .ke-gnb a { padding-left: 9px; padding-right: 9px; font-size: 16px; }
+  #kaimpa-edu .ke-room { padding: 0 15px; font-size: 16px; }
+}
+@media (max-width: 1020px) {
+  #kaimpa-edu [id] { scroll-margin-top: 128px; }
+  #kaimpa-edu .ke-header .ke-header-in { flex-wrap: wrap; gap: 0 16px; min-height: 0; padding-top: 10px; }
+  #kaimpa-edu .ke-brand img { height: 38px; }
+  #kaimpa-edu .ke-brand span { font-size: 18px; }
+  #kaimpa-edu .ke-room { margin-left: auto; padding: 0 16px; font-size: 16px; }
+  #kaimpa-edu .ke-gnb { order: 3; flex: 0 0 100%; margin: 8px 0 0; overflow-x: auto; }
+  #kaimpa-edu .ke-gnb a { padding: 11px 20px 12px 0; font-size: 16px; }
+  #kaimpa-edu .ke-gnb a:hover { box-shadow: none; }
+  #kaimpa-edu .ke-roster { grid-template-columns: 1fr; }
+}
+@media (max-width: 782px) { body.admin-bar #kaimpa-edu .ke-header { top: 46px; } }
+@media (max-width: 720px) {
+  #kaimpa-edu { font-size: 16px; }
+  #kaimpa-edu .ke-wrap { padding: 0 20px; }
+  #kaimpa-edu .ke-topbar { font-size: 12.5px; line-height: 1.5; }
+  #kaimpa-edu .ke-topbar-in { flex-direction: column; align-items: flex-start; gap: 0; min-height: 0; padding-top: 7px; padding-bottom: 5px; }
+  #kaimpa-edu .ke-topbar a { padding: 3px 0; font-size: 13.5px; }
+  #kaimpa-edu .ke-brand img { height: 32px; }
+  #kaimpa-edu .ke-brand span { margin-left: 10px; padding-left: 10px; font-size: 17px; }
+  #kaimpa-edu .ke-gnb a { font-size: 15px; padding-right: 18px; }
+  #kaimpa-edu .ke-gnb .ke-opt { display: none; }
+  #kaimpa-edu .ke-hero { padding-top: 16px; }
+  #kaimpa-edu .ke-hero-main { gap: 26px; padding: 34px 24px 28px; }
+  #kaimpa-edu .ke-hero-text > p:not(.ke-status) { margin-bottom: 24px; font-size: 16.5px; }
+  #kaimpa-edu .ke-hero-fig { padding: 18px 14px 12px; }
+  #kaimpa-edu .ke-strip { padding: 16px 0 32px; }
+  #kaimpa-edu .ke-facts { gap: 10px; }
+  #kaimpa-edu .ke-facts > div { padding: 12px 14px; }
+  #kaimpa-edu .ke-facts dd { font-size: 18.5px; }
+  #kaimpa-edu .ke-sec { padding: 44px 0; }
+  #kaimpa-edu .ke-sec h2 { font-size: 25px; }
+  #kaimpa-edu .ke-sec h3 { font-size: 19px; }
+  #kaimpa-edu .ke-lead { font-size: 17px; }
+  #kaimpa-edu .ke-defs > div { grid-template-columns: 1fr; gap: 4px; }
+  #kaimpa-edu th, #kaimpa-edu td { padding: 11px 8px; font-size: 15px; }
+  #kaimpa-edu tbody th { width: 34px; }
+  #kaimpa-edu td span { font-size: 14px; }
+  #kaimpa-edu .ke-by { white-space: normal; }
+  #kaimpa-edu .ke-steps, #kaimpa-edu .ke-previews, #kaimpa-edu .ke-contact { grid-template-columns: 1fr; }
+  #kaimpa-edu .ke-steps { gap: 12px; }
+  #kaimpa-edu .ke-steps > li { padding: 18px 20px 20px; }
+  #kaimpa-edu .ke-practice { padding: 20px; }
+  #kaimpa-edu .ke-report { grid-template-columns: 1fr; gap: 14px; padding: 12px; }
+  #kaimpa-edu .ke-report figcaption { padding: 0 4px 4px; }
+  #kaimpa-edu .ke-report figcaption strong { font-size: 19px; }
+  #kaimpa-edu .ke-report figcaption p { margin-top: 8px; font-size: 15.5px; }
+  #kaimpa-edu .ke-q { font-size: 17.5px; }
+  #kaimpa-edu .ke-card > div { grid-template-columns: 84px minmax(0, 1fr); }
+  #kaimpa-edu .ke-footer-in { grid-template-columns: 1fr; gap: 20px; }
+  #kaimpa-edu .ke-footer-logo { width: 180px; }
+}
+@media (max-width: 400px) {
+  #kaimpa-edu .ke-wrap { padding: 0 14px; }
+  #kaimpa-edu .ke-brand img { height: 26px; }
+  #kaimpa-edu .ke-brand span { font-size: 15.5px; }
+  #kaimpa-edu .ke-room { min-height: 40px; padding: 0 12px; font-size: 15px; }
+  #kaimpa-edu .ke-hero-main { padding: 28px 18px 24px; }
+  #kaimpa-edu th, #kaimpa-edu td { padding-left: 5px; padding-right: 5px; }
+}

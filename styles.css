@@ -117,6 +117,16 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; }
 .clips .yt::after { width: 44px; height: 44px; margin: -22px 0 0 -22px; background-size: 22px; box-shadow: 0 0 0 2px rgba(255, 255, 255, .88); }
 .clips figcaption { margin-top: 0; color: var(--slate); }
 .clips figcaption strong { color: var(--ink); font-size: 16px; }
+/* 넓은 영상 카드: 첫 화면 영상 목록의 첫 항목, 유형 화면 */
+.clips .clips-main { grid-column: 1 / -1; }
+.clip-wide, .clips .clip-wide { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 30px; align-items: center; padding: 16px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+.clip-wide.playing, .clips .clip-wide.playing { grid-template-columns: 1fr; gap: 16px; }
+.clip-wide .yt { border-radius: 8px; }
+.clip-wide .yt::after { width: 60px; height: 60px; margin: -30px 0 0 -30px; background-size: 30px; }
+.clip-wide figcaption { margin-top: 0; padding-right: 14px; color: var(--slate); }
+.clip-wide figcaption strong, .clips .clip-wide figcaption strong { margin-bottom: 4px; color: var(--navy); font-size: 23px; line-height: 1.4; }
+.clip-wide figcaption p { flex: 0 0 100%; max-width: 33em; margin: 12px 0 0; color: var(--ink); font-size: 16.5px; line-height: 1.75; }
+.types + .clip-wide { margin-top: 20px; }
 
 /* 양성과정 띠 */
 .course { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto; gap: 32px; align-items: center; margin-top: 24px; padding: 26px 30px; border: 1px solid var(--rule); border-left: 5px solid var(--teal-2); border-radius: 10px; background: #fff; }
@@ -292,6 +302,14 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
 .devices dl { margin: 0; font-size: 15.5px; line-height: 1.7; }
 .devices dt { float: left; clear: left; margin-right: 8px; color: var(--teal); font-weight: 700; }
 .devices dd { margin: 0 0 4px; color: var(--slate); overflow: hidden; }
+.devices > li.dev-clip { display: block; }
+.dev-clip .clip { display: grid; grid-template-columns: minmax(0, 232px) minmax(0, 1fr); gap: 22px; align-items: center; height: 100%; }
+.dev-clip .clip.playing { grid-template-columns: 1fr; gap: 14px; height: auto; }
+.dev-clip .yt { border-radius: 8px; }
+.dev-clip .yt::after { width: 44px; height: 44px; margin: -22px 0 0 -22px; background-size: 22px; box-shadow: 0 0 0 2px rgba(255, 255, 255, .88); }
+.dev-clip figcaption { margin-top: 0; color: var(--slate); font-size: 15px; }
+.dev-clip figcaption strong { margin-bottom: 8px; color: var(--navy); font-size: 20px; line-height: 1.45; }
+.dev-clip figcaption p { flex: 0 0 100%; margin: 0 0 8px; color: var(--ink); font-size: 16px; line-height: 1.7; }
 .figure { margin: 28px 0 0; padding: 26px; border-radius: 12px; background: var(--navy); }
 .figure img { width: min(100%, 720px); margin: 0 auto; }
 .figure figcaption { margin-top: 10px; color: #c9d5e4; font-size: 14.5px; text-align: center; }
@@ -328,6 +346,7 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
   .members { grid-template-columns: 1fr; gap: 30px; }
   .types { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .clip-wide, .clips .clip-wide { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; }
 }
 /* 넓은 화면용 메뉴가 막 시작되는 폭에서는, 웹 글꼴이 붙기 전의 대체 글꼴(글자 폭이 더 넓다)로도 한 줄에 들어가도록 간격을 줄인다. */
 @media (min-width: 1021px) and (max-width: 1100px) {
@@ -373,6 +392,12 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
   .clips { margin-top: 32px; }
   .clips .clip { grid-template-columns: 132px minmax(0, 1fr); gap: 14px; padding: 12px; }
   .clips figcaption strong { font-size: 15px; }
+  .clip-wide, .clips .clip-wide, .clip-wide.playing, .clips .clip-wide.playing, .dev-clip .clip { grid-template-columns: 1fr; gap: 14px; }
+  .clip-wide, .clips .clip-wide { padding: 12px; }
+  .clip-wide figcaption { padding: 0 4px 4px; }
+  .clip-wide figcaption strong, .clips .clip-wide figcaption strong { font-size: 19px; }
+  .clip-wide figcaption p { margin-top: 8px; font-size: 15.5px; }
+  .clip-wide .yt::after { width: 56px; height: 56px; margin: -28px 0 0 -28px; background-size: 28px; }
   .course { grid-template-columns: 1fr; padding: 22px 20px; }
   .course .course-lead { font-size: 20px; }
   .chair { grid-template-columns: 92px minmax(0, 1fr); gap: 0 16px; }
@@ -446,7 +471,7 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
 @media print {
   @page { size: A4; margin: 14mm 14mm 16mm; }
   body { font-size: 10pt; line-height: 1.5; }
-  .topbar, .gnb, .menu-btn, .edu-link, .skip-link, .lnb, .crumb, .actions, .agencies, .footer-links, .quick, .hero-actions, .clip-lead, .clips { display: none !important; }
+  .topbar, .gnb, .menu-btn, .edu-link, .skip-link, .lnb, .crumb, .actions, .agencies, .footer-links, .quick, .hero-actions, .clip-lead, .clips, .clip-wide, .dev-clip { display: none !important; }
   .site-header { position: static; border-bottom: 1.5pt solid var(--navy); }
   .header-inner { min-height: 0; padding: 0 0 6pt; }
   .brand img { height: 26pt; }
