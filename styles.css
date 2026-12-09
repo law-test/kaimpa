@@ -127,6 +127,7 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; }
 .clip-wide figcaption strong, .clips .clip-wide figcaption strong { margin-bottom: 4px; color: var(--navy); font-size: 23px; line-height: 1.4; }
 .clip-wide figcaption p { flex: 0 0 100%; max-width: 33em; margin: 12px 0 0; color: var(--ink); font-size: 16.5px; line-height: 1.75; }
 .types + .clip-wide { margin-top: 20px; }
+.clip-wide + .clip-wide { margin-top: 16px; }
 
 /* 양성과정 띠 */
 .course { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto; gap: 32px; align-items: center; margin-top: 24px; padding: 26px 30px; border: 1px solid var(--rule); border-left: 5px solid var(--teal-2); border-radius: 10px; background: #fff; }
@@ -172,6 +173,7 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; }
 .member-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--navy); }
 .member-list a { display: block; height: 100%; padding: 14px 4px 13px; border-bottom: 1px solid var(--rule); text-decoration: none; }
 .member-list .role { display: block; font-size: 14px; line-height: 1.5; }
+.member-list .role span { display: inline-block; }
 .member-list strong { display: block; margin-top: 2px; color: var(--navy); font-size: 19px; line-height: 1.4; }
 .member-list a:hover strong { color: var(--teal); text-decoration: underline; }
 
