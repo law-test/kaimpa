@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kaimpa.or.kr/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://kaimpa.or.kr/about.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://kaimpa.or.kr/types.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://kaimpa.or.kr/equipment.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://kaimpa.or.kr/program.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://kaimpa.or.kr/news.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/program.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/news.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/about.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/types.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/equipment.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/intake-2027.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/program-faq.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/inspector.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/exam-checklist.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kaimpa.or.kr/exam-policy.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

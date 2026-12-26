@@ -1,0 +1,49 @@
+/* 협회 소식과 시험감독 자료 */
+.ka-identity { display: block; color: #a1ebdc; font-size: 17px; line-height: 1.6; margin-bottom: 10px; font-weight: 700; }
+.ka-inline { display: flex; flex-wrap: wrap; gap: 9px 25px; padding: 16px 0 0; margin: 15px 0 0; }
+.ka-inline a, .ka-reading a:not(.btn), .ka-source { color: var(--teal); font-weight: 650; text-underline-offset: 4px; }
+.ka-index { padding-top: 28px; padding-bottom: 30px; }
+.ka-links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 44px; border-top: 2px solid var(--navy); }
+.ka-links a { display: grid; grid-template-columns: 6em 1fr auto; align-items: center; padding: 18px 2px; border-bottom: 1px solid var(--rule); column-gap: 14px; color: var(--navy); font-size: 17px; font-weight: 650; text-decoration: none; }
+.ka-links .ka-topic { color: var(--teal); font-size: 14px; }
+.ka-links a:hover, .ka-links a:focus-visible { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
+.ka-reading { display: grid; grid-template-columns: minmax(0,1fr) minmax(245px, 29%); gap: clamp(36px,6vw,100px); padding-block: 54px 70px; }
+.ka-story { min-width: 0; }
+.ka-stamp { color: var(--teal); font-size: 15px; font-weight: 650; margin: 0; }
+.ka-reading section { margin: 30px 0 0; padding-top: 26px; border-top: 1px solid var(--rule); break-inside: avoid; }
+.ka-reading h2 { font-size: clamp(21px,2.1vw,25px); color: var(--navy); margin: 0 0 14px; line-height: 1.45; }
+.ka-reading section p, .ka-option { line-height: 1.85; font-size: 17.5px; margin: 0; }
+.ka-reading p.ka-source { margin-top: 10px; font-size: 15.5px; }
+.ka-aside { align-self: start; border-top: 3px solid var(--teal); background: var(--paper); padding: 24px; }
+.ka-aside h2 { font-size: 19px; }
+.ka-aside ul { list-style: none; padding: 0; margin: 0; }
+.ka-aside li { padding: 14px 0; border-top: 1px solid var(--rule); }
+.ka-aside li a:not(.btn) { font-size: 16px; color: var(--navy); text-decoration: none; }
+.ka-aside li a:hover { text-decoration: underline; }
+.ka-aside p { margin: 16px 0 0; font-size: 16px; }
+.ka-reading .ka-aside .btn { width: 100%; margin-top: 10px; color: white; background: var(--teal); }
+.ka-progress:not([hidden]) { display: flex; align-items: center; padding: 20px 0 0; gap: 12px; font-weight: 650; color: var(--teal); }
+.ka-progress progress { accent-color: var(--teal); height: 14px; flex: 1; min-width: 0; }
+.ka-option { display: flex; gap: 12px; align-items: flex-start; padding-block: 8px; cursor: pointer; }
+.ka-option input { margin: .3em 0 0; width: 21px; height: 21px; flex: none; accent-color: var(--teal); }
+.ka-option input:checked + span { color: var(--teal); }
+.ka-crumb { flex-wrap: wrap; }
+@media(max-width:860px){
+  .ka-reading, .ka-links { grid-template-columns: minmax(0,1fr); }
+  .ka-reading { padding-block: 32px; gap: 32px; }
+  .ka-reading section p, .ka-option { font-size: 16.5px; }
+  .ka-links a { grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 16px; }
+  .ka-topic { grid-column: 1 / -1; }
+  .ka-index { padding-block: 22px; }
+  .ka-inline { padding-top: 8px; }
+}
+@media print {
+  .ka-aside, .ka-inline, .ka-progress, .ka-reading .js-print, .ka-crumb { display: none !important; }
+  .ka-reading { display: block; padding-block: 0; }
+  .ka-reading section { padding-top: 8pt; margin-top: 9pt; }
+  .ka-reading h2 { margin-bottom: 5pt; font-size: 13pt; }
+  .ka-reading section p, .ka-option { font-size: 10pt; padding: 2pt 0; line-height: 1.5; }
+  .ka-option input { width: 11pt; height: 11pt; }
+}
+.home-head #guide-header { padding: 0; margin: 0; border: 0; }
+.ka-stamp, .ka-aside a { overflow-wrap: anywhere; }
