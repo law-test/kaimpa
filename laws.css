@@ -1,0 +1,52 @@
+#main.law-main{--border:#d5e0e7;padding-bottom:65px;word-break:keep-all;overflow-wrap:anywhere;line-height:1.67;max-width:1130px}
+.law-main [hidden]{display:none!important}.law-main :is(section,aside,article){scroll-margin-top:108px}
+.law-main h2,.law-main h3,.law-main p{margin:0}.law-main h2,.law-main h3{color:var(--navy);line-height:1.42;letter-spacing:-.035em;text-wrap:pretty}
+.law-main h2{font-size:clamp(22px,2.2vw,30px)}.law-main h3{font-size:21px}
+.law-main a{color:var(--teal);font-weight:650;text-decoration-thickness:1px;text-underline-offset:4px}
+.law-main a:hover{text-decoration:underline}
+.law-nav{display:flex;gap:12px 28px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--border)}
+.law-nav a{font-size:17px;text-decoration:none;color:var(--navy)}
+.law-nav a:last-child{color:var(--teal);margin-left:auto}
+.law-heading{display:flex;gap:5px 15px;align-items:baseline;justify-content:space-between;margin:42px 0 17px;flex-wrap:wrap}
+.law-heading span,.law-heading time{font-size:15px;color:var(--slate)}
+.law-feature{display:grid;grid-template-columns:1fr 1fr;border-block:3px solid var(--navy);border-bottom:1px solid var(--border)}
+.law-feature article{display:flex;flex-direction:column;gap:11px;padding:24px 28px 24px 0}
+.law-feature article+article{border-left:1px solid var(--border);padding-right:0;padding-left:28px}
+.law-key b{color:var(--teal);font-weight:700;font-size:15px}
+.law-feature ul{margin:0 0 5px;padding-left:1.28em;list-style:disc}
+.law-feature li{margin:0 0 6px}.law-feature li::marker{color:var(--teal)}
+.law-feature article>div,.law-key aside>div{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:auto}
+.law-main :is(p,li){font-size:16.5px;color:#34485a;line-height:1.7}
+.law-key aside{margin-top:26px;padding:24px 30px;background:#f0f6f7;border-left:4px solid #0b7468}
+.law-key aside h3{margin:6px 0 12px}.law-key aside p{margin-bottom:10px}.law-key aside p.law-alert{color:#735115;font-weight:600}
+.law-key aside>div{padding-top:6px}
+.law-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px;background:var(--paper);padding:18px 22px;color:var(--navy);font-weight:680}
+.law-search input,.law-search button{border:1px solid #9caebe;border-radius:4px;padding:10px 13px;font:inherit;min-height:46px}
+.law-search input{flex:1;min-width:140px;font-weight:450;background:white}
+.law-search button{background:var(--navy);color:white;cursor:pointer}
+.law-search output{font-weight:550;font-size:15px;color:var(--teal)}
+.law-section{margin-top:42px}.law-section h2{border-bottom:2px solid var(--navy);padding:0 0 14px;font-size:23px}
+.law-section h2 span{font-size:17px;color:var(--teal)}
+.law-record{display:grid;grid-template-columns:216px 1fr;gap:28px;padding:22px 2px;border-bottom:1px solid var(--border)}
+.law-record div:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.law-record div:first-child span{background:#e2f2ed;color:#075f55;font-weight:670;padding:3px 8px;border-radius:3px;font-size:14px}
+.law-record b{font-size:16px;color:var(--navy)}.law-record small{font-size:14px;color:#535f73}
+.law-record h3 a{text-decoration:none;color:var(--navy);font-size:20px}
+.law-record h3 a span{font-size:15px;color:var(--teal)}.law-record strong{display:block;color:#246553;font-size:15px;margin:4px 0 6px;font-weight:600}
+.law-main .law-end{margin-top:34px}
+@media(max-width:760px){
+.law-nav{gap:9px 18px}.law-nav a{font-size:15px}.law-nav a:last-child{margin:0}.law-feature{display:block}
+.law-feature article+article{border:none;border-top:1px solid var(--border);padding-left:0}
+.law-feature article{padding-right:0}.law-key aside{padding:17px 16px}
+.law-heading,.law-section{margin-top:30px}
+.law-main h3,.law-record h3 a{font-size:19px}.law-main :is(p,li){font-size:16px}
+.law-search{gap:8px;padding:12px}.law-search label{width:100%}.law-search input{width:62%;min-width:80px;font-size:16px;padding-inline:8px}
+.law-search output{width:100%}.law-record{display:block}.law-record div:first-child{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:8px}
+.law-record b{font-size:15px}.law-record strong{font-size:14px}
+}
+#register .law-help{max-width:920px;margin:14px 0}
+#register .law-record div:first-child span{background:#fff3d8;color:#70430b}
+#register .law-record p+a{display:inline-block;font-size:15px;margin-top:7px}
+#register .law-record h3{font-size:20px}
+#register .law-record:first-of-type{border-top:1px solid var(--border);margin-top:22px}
+.law-nav{column-gap:22px}

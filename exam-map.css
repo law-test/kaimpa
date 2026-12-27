@@ -213,3 +213,9 @@
 #main .m-pick-title button:hover,#main .m-find button:hover{background:#d9eeea}
 @media(pointer:coarse){#main .m-pick-title button{min-height:44px}}
 @media(max-width:520px){#main .m-pair select{margin-bottom:12px}.m-rule-examples{gap:6px}#compare .m-rule-examples a{min-height:42px}}
+
+#compare .m-linked{background:#eef7f6;padding:13px 16px;border-left:3px solid var(--green);margin-top:14px}
+#compare .m-linked a{display:block;margin-top:7px;font-weight:700;line-height:1.55}
+#compare .m-linked a:not([href]){color:#415971;text-decoration:none}
+#compare .m-linked p{font-size:15px}
+#catalog a.m-rel{color:var(--green)}

@@ -538,3 +538,11 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
  .quick svg {width:26px;height:26px}
 }
 @media screen and (max-width:660px){.quick a{word-break:keep-all;white-space:normal;text-align:center}}
+
+@media screen and (min-width:1021px){
+ .gnb>ul>li:not(.gnb-edu)>a{font-size:clamp(15px,1.27vw,16.5px);padding-inline:clamp(6px,calc(1.4vw - 9px),10px)}
+ .brand img{height:clamp(36px,calc(4vw - 7px),45px)}
+ .header-inner{gap:9px}
+ .gnb>ul>li.gnb-edu{margin-left:6px}
+ .gnb>ul>li.gnb-edu>a{padding-inline:14px}
+}
