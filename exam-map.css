@@ -199,3 +199,17 @@
 .m-rule-cell strong+p,.m-rule-cell p+small{margin-top:6px}
 #main .m-rule-cell strong{font-size:16px;color:#183f58}
 @media(max-width:520px){.m-rule-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.m-rule-examples a{font-size:14px;padding:8px 3px;text-align:center;justify-content:center;min-height:44px}}
+#compare .m-blurb{max-width:none}
+@media(min-width:1080px){.m-rule-examples a{font-size:14px;padding-inline:11px;justify-content:center;flex:1 1 auto}}
+@media(min-width:521px) and (max-width:1079px){.m-rule-examples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.m-rule-examples a{font-size:14px;padding-inline:4px;justify-content:center;text-align:center}}
+.m-pair>div{min-width:0}
+.m-pick-title{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#main .m-pick-title button,#main .m-find button{cursor:pointer;border:0;color:#0b605b;background:none;min-height:38px;font-size:15px;font-weight:650}
+#main .m-pick-title button{padding:4px 9px;border:1px solid #b6d4d0;border-radius:8px}
+#main .m-find{margin:8px 0 12px;border:1px solid #adcbc9;padding:10px;background:#f4faf9;border-radius:9px}
+#main .m-find input{width:100%;font-size:16px;padding:9px 10px;border-radius:6px;border:1px solid #8299aa;min-height:44px;background:white;color:#17354b}
+#main .m-find button{display:block;text-align:left;padding:9px 6px;min-height:44px;width:100%;border-bottom:1px solid #dbe7ed;overflow-wrap:anywhere}
+#main .m-find p{font-size:14px;margin:9px 4px}
+#main .m-pick-title button:hover,#main .m-find button:hover{background:#d9eeea}
+@media(pointer:coarse){#main .m-pick-title button{min-height:44px}}
+@media(max-width:520px){#main .m-pair select{margin-bottom:12px}.m-rule-examples{gap:6px}#compare .m-rule-examples a{min-height:42px}}
