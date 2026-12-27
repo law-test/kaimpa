@@ -512,3 +512,18 @@ tfoot th, tfoot td { background: var(--paper); color: var(--navy); font-weight: 
   .footer-logo, .footer-note, .copyright { display: none; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* 시험 지도 메뉴 추가 */
+@media screen and (min-width:1021px) {
+ .gnb > ul > li:not(.gnb-edu) > a {padding-inline:clamp(8px,calc(3vw - 23px),16px)}
+ .header-inner {gap:14px}
+}
+@media screen and (min-width:1021px) and (max-width:1130px) {
+ .gnb > ul > li:not(.gnb-edu) > a {font-size:16px;padding-inline:9px}
+ .brand img {height:43px}
+}
+@media screen and (min-width:1101px) {
+ .quick ul {grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+ .quick a {padding:14px 12px;gap:9px;font-size:16px;justify-content:center}
+ .quick svg {width:32px;height:32px}
+}
