@@ -193,3 +193,9 @@
  .m-pair{gap:0}
  .m-rule-cell+.m-rule-cell{border-left:0;border-top:1px dashed #cbdae3}
 }
+.m-rule-examples{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.m-rule-examples a{display:inline-flex;min-height:41px;align-items:center;border:1px solid #c9d8e4;border-radius:24px;color:#134d61;text-decoration:none;font-weight:650;font-size:15px;line-height:1.45;padding:8px 15px}
+.m-rule-examples a:hover,.m-rule-examples a[aria-current]{background:#0b6159;color:#fff;border-color:#0b6159}
+.m-rule-cell strong+p,.m-rule-cell p+small{margin-top:6px}
+#main .m-rule-cell strong{font-size:16px;color:#183f58}
+@media(max-width:520px){.m-rule-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.m-rule-examples a{font-size:14px;padding:8px 3px;text-align:center;justify-content:center;min-height:44px}}
